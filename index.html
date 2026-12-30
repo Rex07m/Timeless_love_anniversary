@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A timeless anniversary keepsake — photos, letter, timeline, pixel bouquet & soft music for the one you love." />
+  <meta property="og:title" content="Our Anniversary — Timeless Love" />
+  <meta property="og:description" content="A private digital keepsake made just for us." />
+  <meta property="og:type" content="website" />
+  <title>Our Anniversary · Timeless Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <section class="intro" id="intro">
+    <div class="intro__bg"></div><div class="intro__content">
+      <p class="intro__eyebrow">A private keepsake</p><h1 class="intro__title">Happy Anniversary</h1>
+      <p class="intro__sub">Something soft was made just for you.</p>
+      <div class="intro__actions"><button class="btn btn--primary" id="openGift">Open the gift</button><button class="btn btn--ghost" id="waitBtn">Not yet…</button></div>
+      <p class="intro__hint" id="waitHint" hidden>Take your time. Whenever you’re ready.</p>
+    </div><div class="intro__petal" aria-hidden="true"></div>
+  </section>
+  <main class="main" id="main" hidden>
+    <button class="music-btn" id="musicBtn" aria-label="Play or pause music" title="Music"><span class="music-btn__icon">♪</span></button>
+    <section class="hero section" id="hero"><div class="hero__inner">
+      <p class="hero__date">Our Anniversary</p><h1 class="hero__names"><span id="name1">You</span><span class="hero__amp">&</span><span id="name2">Me</span></h1>
+      <p class="hero__tagline">Every ordinary day became extraordinary because of you.</p>
+      <div class="hero__photo-frame"><div class="hero__photo" id="heroPhoto"><span class="hero__photo-placeholder">Your photo here</span></div><div class="hero__photo-glow"></div></div>
+    </div></section>
+    <section class="bouquet section" id="bouquet"><div class="section__header"><p class="section__eyebrow">For you</p><h2 class="section__title">Rose Bouquet</h2><p class="section__desc">Drag to turn · scroll to zoom · butterfly follows your hand</p></div>
+      <div class="bouquet__stage bouquet__stage--3d"><div class="garden-wrap" id="gardenWrap"><canvas id="gardenCanvas" aria-label="Interactive 3D flower and butterfly"></canvas><p class="garden-hint">Drag · scroll to zoom · move mouse to guide the butterfly</p></div><div class="bouquet__meaning"><h3>Red Roses &amp; Butterfly</h3><p>Your 3D roses and butterfly under the stars — drag to turn, scroll to zoom. Tuned for phone and PC.</p></div></div>
+    </section>
+    <section class="timeline section" id="timeline"><div class="section__header"><p class="section__eyebrow">Our story</p><h2 class="section__title">Moments That Matter</h2></div><div class="timeline__track">
+      <article class="timeline__item"><div class="timeline__dot"></div><div class="timeline__card"><time class="timeline__date">The beginning</time><h3>First spark</h3><p>The day the world quietly rearranged itself around us.</p></div></article>
+      <article class="timeline__item"><div class="timeline__dot"></div><div class="timeline__card"><time class="timeline__date">Growing closer</time><h3>Shared days</h3><p>Coffee, late talks, inside jokes, and the soft weight of choosing each other again.</p></div></article>
+      <article class="timeline__item"><div class="timeline__dot"></div><div class="timeline__card"><time class="timeline__date">Today</time><h3>Still us</h3><p>Another year of ordinary magic. Thank you for being my favourite place.</p></div></article>
+    </div></section>
+    <section class="gallery section" id="gallery"><div class="section__header"><p class="section__eyebrow">Us, in frames</p><h2 class="section__title">Photo Gallery</h2></div><div class="gallery__grid" id="galleryGrid"></div>
+      <div class="gallery__lightbox" id="lightbox" hidden><button class="lightbox__close" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImg" alt="" /><p id="lightboxCaption"></p></div>
+    </section>
+    <section class="reasons section" id="reasons"><div class="section__header"><p class="section__eyebrow">Because</p><h2 class="section__title">Reasons I Love You</h2></div><div class="reasons__list" id="reasonsList"></div></section>
+    <section class="letter-section section" id="letter"><div class="section__header"><p class="section__eyebrow">From the heart</p><h2 class="section__title">A Letter For You</h2></div><article class="letter"><div class="letter__paper">
+      <p class="letter__greeting">My love,</p><div class="letter__body" id="letterBody">
+        <p>Another year has folded itself into our story, and I still find myself surprised by how gentle and steady this feeling remains.</p>
+        <p>You are the quiet I come home to. The laugh that rewrites a hard day. The hand I reach for without thinking.</p>
+        <p class="letter__highlight">Thank you for choosing us — again and again.</p>
+        <p>I hope this little digital keepsake feels like a warm room: soft light, familiar music, and the knowledge that someone is thinking of you with care.</p>
+        <p>Happy anniversary. Here’s to more ordinary days that feel extraordinary because you’re in them.</p>
+      </div><p class="letter__sign">Always yours</p>
+    </div></article></section>
+    <section class="closing section" id="closing"><div class="closing__inner"><div class="closing__orb" id="closingOrb"><span class="closing__heart">♥</span></div>
+      <h2 class="closing__title">Forever starts every day</h2><p class="closing__text">This page is a small room that holds a little of our light. Come back whenever you want to remember.</p><button class="btn btn--primary" id="confettiBtn">Celebrate once more</button>
+    </div></section>
+    <footer class="footer"><p>Made with care · A private anniversary keepsake</p></footer>
+  </main>
+  <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module" src="js/garden3d.js"></script><script src="js/confetti.js"></script><script src="js/main.js"></script>
+</body></html>
